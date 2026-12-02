@@ -11,5 +11,6 @@ ignoredOptionalDependencies:
 
 overrides:
   postcss-nested>postcss-selector-parser: ^7.1.6
+  cross-spawn: ^7.1.2
   minimatch: ^11.0.3
   satteri: ^0.11.7
