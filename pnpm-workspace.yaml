@@ -15,3 +15,4 @@ overrides:
   css-what: ^8.1.0
   minimatch: ^11.0.10
   satteri: ^0.11.7
+  semver: ^7.8.6
