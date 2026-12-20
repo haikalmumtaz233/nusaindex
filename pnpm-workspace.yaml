@@ -13,5 +13,5 @@ overrides:
   postcss-nested>postcss-selector-parser: ^7.1.6
   cross-spawn: ^7.1.2
   css-what: ^8.1.0
-  minimatch: ^11.0.3
+  minimatch: ^11.0.10
   satteri: ^0.11.7
